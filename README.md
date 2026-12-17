@@ -3,8 +3,6 @@ Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchro
 
 Contents
 
-  appendices.pdf        Appendix A (Preliminaries) and Appendix B
-                        (Proofs) of the paper.
   genset_example.ipynb  Python implementation of Example 3.8
                         ("Consensus from generating set"). It reproduces
                         the two runs of Fig. 2(b) and simulates the
