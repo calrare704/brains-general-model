@@ -1,5 +1,5 @@
 Supplementary code for the paper "Consensus via Generating Sets in
-Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony" by J. Paz, C. Ramírez, C. Rocha and F. Valencia.
+Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony" by Sophia Knight, J. Paz, C. Ramírez, C. Rocha and F. Valencia.
 
 Contents
 
