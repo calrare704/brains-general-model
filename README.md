@@ -1,6 +1,5 @@
-Supplementary material for AAMAS 2027 submission 2663 (anonymous):
-"Consensus via Generating Sets in Multi-Agent Opinion Dynamics under
-Changing Influence, Bias, and Partial Synchrony"
+Supplementary code for the paper "Consensus via Generating Sets in
+Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony" by J. Paz, C. Ramírez, C. Rocha and F. Valencia.
 
 Contents
 
